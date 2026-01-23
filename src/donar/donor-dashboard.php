@@ -18,7 +18,7 @@
       <div
         class="max-w-7xl mx-auto px-4 h-16 flex justify-between items-center"
       >
-        <a href="/" class="flex items-center gap-3">
+        <a href="../../index.html" class="flex items-center gap-3">
           <div class="bg-gradient-to-r from-red-500 to-pink-600 p-2 rounded-xl">
             <i data-lucide="droplet" class="text-white w-6 h-6"></i>
           </div>
@@ -53,7 +53,7 @@
           </a>
 
           <a
-            href="../../index.html"
+            href="../logout.php"
             class="flex items-center gap-2 px-4 py-2 hover:bg-gray-100 rounded-lg"
           >
             <i data-lucide="log-out" class="w-4 h-4"></i>
