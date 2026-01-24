@@ -380,6 +380,7 @@ foreach($suspiciousRaw as $row) {
                 // Optimistic UI Update: Update the local array and re-render
                 if (module === 'donors') {
                     if (action === 'approve') {
+                        
                         let d = donors.find(x => x.id == id);
                         if(d) d.status = 'approved';
                     } else if (action === 'reject') {

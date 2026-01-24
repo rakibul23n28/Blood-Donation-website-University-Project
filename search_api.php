@@ -8,7 +8,7 @@ $location = $_GET['location'] ?? '';
 try {
     // Build Query
     $sql = "
-        SELECT u.full_name as name, d.location, d.blood_group 
+        SELECT u.full_name as name, d.location, d.blood_group , d.id
         FROM donors d
         JOIN users u ON d.user_id = u.id
         WHERE d.is_active = 1

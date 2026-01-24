@@ -37,7 +37,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     if ($user['role'] === 'admin') {
                         header("Location: admin/admin.php");
                     } elseif ($user['role'] === 'donor') {
-                        header("Location: ./donor/donor-dashboard.php");
+                        header("Location: ./donar/donor-dashboard.php");
                     } else {
                         header("Location: ./receipent/recipient-dashboard.php");
                     }

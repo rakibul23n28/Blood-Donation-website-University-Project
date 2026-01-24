@@ -96,9 +96,9 @@ try {
             <?php 
                 // Determine Dashboard Link based on Role
                 $dashboardLink = "#";
-                if($_SESSION['role'] == 'admin') $dashboardLink = "admin_dashboard.php";
-                elseif($_SESSION['role'] == 'donor') $dashboardLink = "donor-dashboard.php";
-                elseif($_SESSION['role'] == 'recipient') $dashboardLink = "recipient-dashboard.php";
+                if($_SESSION['role'] == 'admin') $dashboardLink = "./src/admin/admin.php";
+                elseif($_SESSION['role'] == 'donor') $dashboardLink = "./src/donar/donor-dashboard.php";
+                elseif($_SESSION['role'] == 'recipient') $dashboardLink = "./src/receipent/recipient-dashboard.php";
             ?>
             
             <a href="<?php echo $dashboardLink; ?>" class="hover:underline font-bold">Dashboard</a>
@@ -251,21 +251,7 @@ try {
             <div id="donorsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8 max-h-60 overflow-y-auto">
                 </div>
 
-            <div class="bg-blue-50 border border-blue-100 p-6 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-4">
-              <div class="flex items-center gap-4">
-                <div class="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center text-white">
-                  <i class="fas fa-info-circle"></i>
-                </div>
-                <div>
-                  <h4 class="font-bold text-gray-800">Want to Contact These Donors?</h4>
-                  <p class="text-sm text-gray-500">Create a free account to send requests directly</p>
-                </div>
-              </div>
-              <div class="flex gap-2 w-full md:w-auto">
-                <a href="./src/register.php" class="flex-1 md:flex-none bg-blue-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition text-center">Sign Up Free</a>
-                <a href="login.php" class="flex-1 md:flex-none border border-blue-200 text-blue-600 px-6 py-3 rounded-xl font-bold hover:bg-white transition text-center">Login</a>
-              </div>
-            </div>
+
           </div>
         </div>
       </div>
@@ -929,7 +915,7 @@ try {
                             <div class="flex items-center gap-4">
                                 <div class="bg-red-600 w-10 h-10 rounded-full flex items-center justify-center text-white"><i class="fas fa-user"></i></div>
                                 <div>
-                                    <h4 class="font-bold text-gray-800 text-sm">${d.name}</h4>
+                                    <a href="./src/donar/donor-profile.php?id=${d.id}" class="hover:text-red-500 transition-colors"><h4 class="font-bold text-gray-800 text-sm">${d.name}</h4></a>
                                     <p class="text-[10px] text-gray-400"><i class="fas fa-map-marker-alt mr-1"></i>${d.location}</p>
                                     <div class="flex items-center gap-2 mt-1">
                                         <span class="text-[9px] text-green-500 font-bold">• Active Donor</span>
